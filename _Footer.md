@@ -1,0 +1,1 @@
+[Tessarr repository](https://github.com/Trifocals3537/Tessarr) · [Releases](https://github.com/Trifocals3537/Tessarr/releases) · [Documentation source](https://github.com/Trifocals3537/Tessarr/tree/main/docs/src/content/docs) · [Report a vulnerability privately](https://github.com/Trifocals3537/Tessarr/security/advisories/new)
